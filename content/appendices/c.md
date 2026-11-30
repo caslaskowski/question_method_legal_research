@@ -16,7 +16,7 @@ Arizona’s workers’ compensation definitions treat as a compensable injury [a
 **Structural Provisions.** Scope and applicability clauses, general rules, specific obligations, exceptions, enforcement and penalty provisions, and effective dates. Knowing where a provision sits in that structure tells you how it interacts with the rest. Give exception language particular respect: phrases like “except that,” “provided, however,” and “unless” carry as much weight as the rule itself, because a client whose conduct falls within an exception is not subject to the statute no matter how squarely the general rule seems to apply.
 
 ::: {.try kind="choice" title="The rule squarely covers your client"}
-Section 4 of a state statute states a general rule that plainly requires what your client failed to do. You have read § 4 twice and it is unambiguous. Is the statutory question answered?
+Section 4 of a state statute states a general rule that plainly requires what your client failed to do. You have read § 4 twice and its meaning seems clear. Is the statutory question answered?
 
 - [ ] Yes. Log § 4 as the rule and move to the cases that have applied it.
     - You have read one section of a scheme. A client whose conduct falls within an exception is outside the statute no matter how squarely the general rule reads, and exceptions are often several sections away.
@@ -48,7 +48,7 @@ Select each layer of a chapter, top to bottom, to see the question it answers an
 
 **Read in context.** A single subsection rarely tells the whole story. Read it alongside the definitions, the exceptions, and the cross-referenced provisions before you conclude what it requires.
 
-**Anticipate how courts will read it using the canons of construction.** When text is ambiguous, courts rely on established interpretive principles. Knowing the common ones helps you predict the reading a court is likely to adopt, and therefore which interpretation to build your analysis around.
+**Anticipate how courts will read it using the canons of construction.** When text is unclear, courts rely on established interpretive principles. Knowing the common ones helps you predict the reading a court is likely to adopt, and therefore which interpretation to build your analysis around.
 
 - **Plain Meaning Rule.** If the text is unambiguous, courts apply it as written; legislative history and policy arguments do not override clear text.
 - **Expressio Unius Est Exclusio Alterius.** The expression of one thing implies the exclusion of others. If a statute lists specific items, courts may infer that unlisted items are excluded.
@@ -72,8 +72,8 @@ Each item is a reading a court gave a statute. Name the canon of construction th
     - “Other occupants” takes its meaning from the lawful occupants listed before it.
 :::
 
-**Spot ambiguity and turn it into your next question.** Finding ambiguity is not a failure of your research; it is a core research skill. Common types include undefined terms, vague standards (“reasonable,” “substantial,” “undue,” “appropriate”), terms of art whose legal meaning differs from everyday meaning, structural ambiguity where the grammar allows more than one reading, and scope ambiguity about what falls inside or outside the statute. Each ambiguity becomes a distinct next question pointing to a distinct source.
+**Spot unclear language and turn it into your next question.** Finding unclear language is a core research skill. Common types include undefined terms, vague standards (“reasonable,” “substantial,” “undue,” “appropriate”), terms of art whose legal meaning differs from everyday meaning, structural ambiguity where the grammar allows more than one reading, and scope ambiguity about what falls inside or outside the statute. Each unclear term becomes a distinct next question pointing to a distinct source.
 
-**Confirm the law by going outside the text.** When you hit an ambiguity, ask: Have courts in your jurisdiction interpreted this term? Does the legislative history address it (Chapter 10)? Has the implementing agency issued guidance or regulations interpreting it (Chapters 7 and 11)? Each is a separate next question. Then make sure the statute is current; statutory text changes, so confirm you are reading the version in force for your matter.
+**Confirm the law by going outside the text.** When you hit unclear language, ask: Have courts in your jurisdiction interpreted this term? Does the legislative history address it (Chapter 10)? Has the implementing agency issued guidance or regulations interpreting it (Chapters 7 and 11)? Each is a separate next question. Then make sure the statute is current; statutory text changes, so confirm you are reading the version in force for your matter.
 
 *\[NextGen Bar Exam Note\] Ambiguity spotting is a named competency in the NextGen Bar Exam’s Foundational Skills Group C. See Chapter 16.*
