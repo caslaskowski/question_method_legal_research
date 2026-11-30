@@ -470,11 +470,23 @@ def url_review(n, slug):
     return "ch-%d/review/%s.html" % (n, slug)
 
 
-def review_cards(n, frag):
-    """The Chapter Review section, inserted before Reviewing Through Practice."""
+EXERCISES_RE = re.compile(r"(?m)^## (Reviewing Through Practice[^\n]*)\n")
+
+
+def split_exercises(md):
+    """(chapter markdown without the exercises, exercises markdown, exercises title)."""
+    m = EXERCISES_RE.search(md)
+    if not m:
+        return md, "", ""
+    return md[:m.start()].rstrip() + "\n", md[m.start():], m.group(1).strip()
+
+
+def review_cards(n, frag, ex_md="", ex_title=""):
+    """The Chapter Review section, appended at the end of the chapter."""
     rv = review_data(n)
-    if not rv:
+    if not rv and not ex_md:
         return frag
+    rv = rv or {}
     cards = []
     q = rv.get("quiz")
     if q:
@@ -482,25 +494,23 @@ def review_cards(n, frag):
         cards.append(("k-quiz", "Quiz", t, "%d questions, feedback on every answer, and a record you can download." % len(q["items"]), rel(1, url_review(n, "quiz"))))
     for d in rv.get("drills", [])[:2]:
         cards.append(("k-drill", "Drill", d["title"], d.get("blurb", ""), rel(1, url_review(n, d["slug"]))))
-    m = re.search(r'<h2 id="([^"]+)"[^>]*>Reviewing Through Practice', frag)
-    if m:
-        n_ex = len(re.findall(r'<div class="exercise"', frag))
-        cards.append(("k-exercises", "Exercises", "Reviewing Through Practice",
+    if ex_md:
+        n_ex = len(re.findall(r"::: \{\.exercise", ex_md))
+        sub = ex_title.split(":", 1)[1].strip() if ":" in ex_title else ""
+        cards.append(("k-exercises", "Exercises", sub or "Reviewing Through Practice",
                       ("%d written exercise%s" % (n_ex, "" if n_ex == 1 else "s") if n_ex else "The written exercises")
-                      + ", each with a deliverable and a self-check. Sample answers are in Appendix H.", "#" + m.group(1)))
+                      + ", each with a deliverable and a self-check. Sample answers are in Appendix H.", rel(1, url_review(n, "exercises"))))
     cards = cards[:4]
     html_cards = "".join(
         '<a class="card %s" href="%s"><span class="kicker">%s</span><span class="card-t">%s</span><span class="card-p">%s</span>'
-        '<span class="arrow">%s</span></a>'
-        % (k, esc(href), kick, esc(title), esc(blurb), "Open &rarr;" if not href.startswith("#") else "Go to the exercises &darr;")
+        '<span class="arrow">Open &rarr;</span></a>'
+        % (k, esc(href), kick, esc(title), esc(blurb))
         for k, kick, title, blurb, href in cards)
     section = ('<section class="chrev" aria-labelledby="chapter-review"><h2 id="chapter-review">Chapter Review'
                '<a class="anchor" href="#chapter-review" aria-label="Link to this section">#</a></h2>'
                '<p class="lede-sm">Check what stuck, then practise the skill. The quiz and the drills keep your answers in this browser and let you '
                'download a record; the exercises are the written assignments.</p>'
                '<div class="card-grid">%s</div></section>' % html_cards)
-    if m:
-        return frag[:m.start()] + section + frag[m.start():]
     return frag + section
 
 
@@ -511,6 +521,16 @@ def review_page(n, title, body, kind, head=""):
               % (rel(2, url_chapter(n)), n, kind, esc(title)))
     back = '<p class="rv-back"><a href="%s#chapter-review">&larr; Back to Chapter %d, %s</a></p>' % (rel(2, url_chapter(n)), n, esc(c["title"]))
     return shell(title, kicker + body + back, 2, url, head=head)
+
+
+def build_exercises(n, ex_md, ex_title):
+    """Reviewing Through Practice as a page of its own under ch-N/review/."""
+    if not ex_md:
+        return
+    body_md = ex_md.split("\n", 1)[1] if "\n" in ex_md else ""
+    body_md = body_md.replace("](../", "](../../")          # links written for a chapter page, one level up
+    frag, _ne = process(body_md, 2, url_review(n, "exercises"), "Chapter %d exercises: %s" % (n, ex_title))
+    write(url_review(n, "exercises"), review_page(n, ex_title, frag, "Exercises"))
 
 
 def build_review(n):
@@ -534,10 +554,11 @@ def build_review(n):
 def build_chapter(n):
     c = CH[n]
     url = url_chapter(n)
-    md = read("content/chapters/ch-%02d.md" % n)
+    md, ex_md, ex_title = split_exercises(read("content/chapters/ch-%02d.md" % n))
     frag, ne = process(md, 1, url, "Chapter %d: %s" % (n, c["title"]))
-    frag = review_cards(n, frag)
+    frag = review_cards(n, frag, ex_md, ex_title)
     build_review(n)
+    build_exercises(n, ex_md, ex_title)
     STATS["embeds"][n] = ne
     pid = c["part"]
     kicker = ('<header class="chead"><p class="num">Chapter %d</p><h1>%s</h1></header>' % (n, esc(c["title"])))

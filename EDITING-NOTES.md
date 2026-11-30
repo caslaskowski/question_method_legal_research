@@ -2,7 +2,7 @@
 
 ## Round 7: Chapter Review cards (quizzes, drills, exercises)
 
-Every chapter now ends with a **Chapter Review** section, placed just before Reviewing Through Practice: up to four cards in the style of the companion site's practice hub. **Quiz** (one per chapter), **Drill** (one or two), **Exercises** (the chapter's existing Reviewing Through Practice, which the card jumps to). Nothing was embedded from anywhere: the quizzes and drills are this edition's own pages, under `ch-N/review/`, each with a back link to the chapter.
+Every chapter now ends with a **Chapter Review** section: up to four cards in the style of the companion site's practice hub. **Quiz** (one per chapter), **Drill** (one or two), **Exercises** (the chapter's Reviewing Through Practice, now a page of its own at `ch-N/review/exercises.html`, reached from the card; the text is unchanged and still lives at the end of the chapter's Markdown, where the build splits it off, so the whole-book DOCX keeps the exercises in place). Nothing was embedded from anywhere: the quizzes and drills are this edition's own pages, under `ch-N/review/`, each with a back link to the chapter.
 
 **Quizzes.** `content/review/ch-NN.json`, 17 quizzes, 172 questions (10 a chapter, 12 for Chapter 3), multiple choice with one-sentence feedback that names the section to reread. They run on `assets/review.js`: answers in any order, feedback as you go, saved in the browser, a downloadable plain-text record with a reflection prompt, Start over. The score and record are what the book's `choice` kind does not do, which is why the quiz has its own small engine. **I wrote every question; none has been reviewed by you.** The editor shows each quiz with the answer key highlighted (Pages, then "Chapter N quiz"). I re-checked them against this branch's text after the team review (the six-item closing-out protocol, the Quick Check, the application-question rewording in Chapters 3, 9, 14 and 16) and adjusted four items; please read the rest.
 
@@ -38,6 +38,7 @@ Every chapter now ends with a **Chapter Review** section, placed just before Rev
 - [ ] **Dealt mode.** The structure proposal (review/06) suggests a one-at-a-time mode for `sort`; the drills would gain most from it on a phone. Not built.
 - [ ] **Quiz retries.** Quizzes lock each answer once given; drills let you try again. Say if you want quizzes to allow a second attempt.
 - [ ] The review reports in `review/` and the chapter review pages in `ch-N/review/` share a word but not a folder; nothing collides.
+- [x] **Merged `team-review`** (the glossary definitions commit) into this branch. The only conflicts were in files the build regenerates (the manifest, the three generated DOCX files, the search index); a rebuild resolved them. The branch merges cleanly into `main`.
 
 
 Working document for Cas. It lists everything I found that needs a decision, a fix, or a fact-check before students see this version. Part II gets the most detail, as requested.
