@@ -20,7 +20,7 @@ annotated outline
 :   The running document that records the product of research: each question's synthesized answer, organized under the structure the final document will take. (Chapter 3)
 
 Application question
-:   A question asking how courts or other authorities have applied a rule to facts in decided matters, answered by locating decisions with facts like the client’s (fact-finding) or, when no articulated rule governs, by building the rule from several sources by analogy (constructive application). Applying the rule to the client’s own facts is a writing step, not a research question. (Chapter 3)
+:   A question asking how courts or other authorities have applied a rule to facts in decided matters, answered by locating decisions with facts like the client’s (fact-finding) or, when no articulated rule governs, by building the rule from several sources by analogy (constructive application). Applying the rule to the client’s own facts is a writing step. (Chapter 3)
 
 authority note
 :   The note accompanying a CFR part that cites the statute empowering the agency to issue it. (Chapter 7)
@@ -119,7 +119,7 @@ hallucination
 :   A generative AI output that is plausible but fabricated, including invented citations, quotations, and holdings. (Chapter 15)
 
 headnote
-:   An editor-written summary of a single point of law in an opinion; a research tool, not authority. (Chapter 5)
+:   An editor-written summary of a single point of law in an opinion; a research tool with no authority of its own. (Chapter 5)
 
 holding
 :   The court's resolution of the issue necessary to its decision; the portion of an opinion carrying precedential weight. (Chapter 5)

@@ -1,4 +1,4 @@
-Secondary sources are the ones that talk *about* the law rather than *being* the law: encyclopedias, treatises, hornbooks, Restatements, ALR annotations, practice guides, and law review articles. They are usually where a research project should start, especially in an unfamiliar area, because a good secondary source hands you the landscape and the citations to the primary authority all at once. The thing to keep in mind while you read one is that it is a map, not the territory. You use it to find and understand the law, but with rare exceptions you do not cite it as the law itself. And reading one is the method you have been practicing, applied to a page. Every source exists to answer certain kinds of questions. A secondary source exists to answer the Exploratory and Definitional questions that open a project, so you read it holding the question you brought.
+Secondary sources are the ones that talk *about* the law rather than *being* the law: encyclopedias, treatises, hornbooks, Restatements, ALR annotations, practice guides, and law review articles. They are usually where a research project should start, especially in an unfamiliar area, because a good secondary source hands you the landscape and the citations to the primary authority all at once. Keep in mind while you read one that it is a map: it points you toward the law without being the law. You use it to find and understand the law, but with rare exceptions you do not cite it as the law itself. And reading one is the method you have been practicing, applied to a page. Every source exists to answer certain kinds of questions. A secondary source exists to answer the Exploratory and Definitional questions that open a project, so you read it holding the question you brought.
 
 
 ::: {.try kind="annotate" title="One encyclopedia paragraph, read for one question" hint="Your question: does the State owe a duty of care to visitors in a park it operates? Select each marked passage to see what a researcher does with it. The entry is an original one written for teaching."}
@@ -21,7 +21,7 @@ Secondary sources are the ones that talk *about* the law rather than *being* the
 
 **Match the source type to your question type.** A no-clue Exploratory question wants an encyclopedia. A foundational question wants a treatise. A survey question across jurisdictions wants an ALR annotation, a Restatement, a CRS report, or a 50-state survey. Choosing the right secondary source for the question you are holding is the first efficiency the method buys you.
 
-**Navigate, do not read end to end.** Use the table of contents and index to jump to the relevant section. You are looking for the discussion that answers your current question, not trying to absorb the whole treatise.
+**Navigate, do not read end to end.** Use the table of contents and index to jump to the relevant section. You are looking for the discussion that answers your current question, and you can leave the rest of the treatise for later.
 
 **Mine the footnotes for primary authority, in the order your question dictates.** This is where my student’s question comes back. When a passage’s footnotes point to half a dozen cases, you do not read all six. You read the one that answers the question you are holding right now, and you log the rest as later questions with their citations noted. The narrative tells you what the law is; the footnotes tell you where to confirm it.
 
@@ -33,11 +33,11 @@ The sentence in the encyclopedia entry that answers your question carries a foot
 - [x] The one from your state that states the rule, and log the other five as leads with the footnote's citations.
     - You read the case that answers the question you are holding. The others stay on the map with their citations, so that if a later question asks how other states have read the rule, the leads are waiting.
 - [ ] None. Cite the encyclopedia; it states the rule clearly.
-    - The entry is a map, not the authority. With rare exceptions, you cite the case the footnote points to, and only after you have read it.
+    - The entry points to the authority; it carries none of its own. With rare exceptions, you cite the case the footnote points to, and only after you have read it.
 - [ ] The most recent one, whatever state it comes from.
     - Recency answers a currency question. Jurisdiction is a different question, and a fresh decision from another state persuades at most, while the older in-state case may bind.
 :::
 
 **Confirm against primary authority, and check currency.** A secondary source can be out of date, can oversimplify, or can simply be wrong. Use it to find and understand the law, then go read the primary authority it points to and verify the rule yourself. Note the source’s “current through” date or check its pocket part, because doctrine described in an older edition may since have changed.
 
-**Cite primary authority, not the secondary source.** With narrow exceptions (a Restatement section a court has adopted, a leading treatise on an unsettled point), you build your argument on the primary authority the secondary source led you to, not on the secondary source itself.
+**Cite the primary authority.** With narrow exceptions (a Restatement section a court has adopted, a leading treatise on an unsettled point), you build your argument on the primary authority the secondary source led you to.

@@ -35,7 +35,7 @@ If reading a statute calls for close attention to text, reading a regulation cal
 
 **Know whether you are reading a performance standard or a design standard.** A performance standard specifies an outcome; a design standard specifies a method. Which one you are reading determines what your client has to do to comply: meet the outcome any way it likes, or follow the prescribed method exactly.
 
-**Follow incorporations by reference.** Regulations sometimes incorporate outside standards (ASTM, ANSI, ISO) by reference. The incorporated standard has the force of law even though its text never appears in the CFR, so “what does the incorporated standard require?” is a real research question, not a detail you can skip.
+**Follow incorporations by reference.** Regulations sometimes incorporate outside standards (ASTM, ANSI, ISO) by reference. The incorporated standard has the force of law even though its text never appears in the CFR, so “what does the incorporated standard require?” is a real research question.
 
 ::: {.try kind="choice" title="The number is not in the CFR"}
 Your client asks how much force a guardrail on the site must withstand. The regulation says guardrails must meet a named ANSI standard, incorporated by reference, and the CFR section prints no number. What do you tell the client?

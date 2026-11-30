@@ -98,7 +98,7 @@ Chapter 3’s demonstration shows selected Research Log entries and outline snap
 | Findings | School facilities are nonpublic forums unless school authorities have, by policy or by practice, opened them for indiscriminate use by the general public or some segment of it. *Dean* runs the inquiry on a student paper by examining the written policy and the paper’s actual practice: who exercised control over content, whether students made the publication decisions in fact, and how the paper functioned over time. Answers the question fully as to the test. Applying it stalled on missing facts. |
 | Source Consulted | *Hazelwood*, 484 U.S. 260; *Dean*, 345 F. Supp. 2d 799 |
 | Next Question | None for the databases. Fact-gathering task opened instead: client call on who decides content, any prior control by the advisor or principal, and whether outside contributions have ever been accepted. |
-| Notes | The writing step revealed the missing facts; those are investigation, not research. Client answers suggest the paper has been run as a nonpublic forum. Forum status bracketed at 3 as a point the other side may contest, on *Dean*’s model. |
+| Notes | The writing step revealed the missing facts; those belong to fact investigation. Client answers suggest the paper has been run as a nonpublic forum. Forum status bracketed at 3 as a point the other side may contest, on *Dean*’s model. |
 
 ### Entry 9: Q9, the late gap fill
 

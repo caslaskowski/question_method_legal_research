@@ -59,15 +59,15 @@ Check your chain against this walkthrough one question at a time.
 
 **Closure.** Practical, and by design. The secondary sources have handed the team the governing framework, the at-will default plus the two exceptions the facts implicate, told you which threads the facts touch, and supplied the primary-authority citations to chase next. Every remaining question is a Focusing or Application question that requires primary authority, which is the work of Chapters 5 and 6. For this exercise, that boundary is the right place to stop. Note what remains open so the next researcher can pick it up.
 
-**What this drill builds.** Choosing the right secondary source for the question in hand, reading for breadth rather than depth, letting facts become relevant as the doctrine reveals them, and recognizing the secondary-to-primary boundary as the natural end of the orientation phase, not a failure to finish.
+**What this drill builds.** Choosing the right secondary source for the question in hand, reading for breadth rather than depth, letting facts become relevant as the doctrine reveals them, and recognizing the secondary-to-primary boundary as the natural end of the orientation phase.
 
-**Before you rely on it.** The doctrines named here, at-will employment, the public-policy and implied-contract exceptions, and protected concerted activity under the National Labor Relations Act, are well-established framing concepts, but their scope varies sharply by state. Treat every label as a lead to verify in your jurisdiction, not a settled rule.
+**Before you rely on it.** The doctrines named here, at-will employment, the public-policy and implied-contract exceptions, and protected concerted activity under the National Labor Relations Act, are well-established framing concepts, but their scope varies sharply by state. Treat every label as a lead to verify in your jurisdiction.
 
 ## The Chapter 5 Drill: Did the Store Owe a Duty?
 
 Check your chain against this walkthrough one question at a time.
 
-**Why this is a case-law-only exercise.** The existence and scope of a common-law duty of care is built by courts, decision by decision, not set out in a statute or a regulation. So a duty question like this one is a pure case-law exercise. The attorney has supplied the vocabulary you would otherwise get from a secondary source, the claim is negligence and the contested element is duty, which lets you drill the case-law moves in isolation: find the leading decision, read it for the rule, then test the client’s facts against analogous cases.
+**Why this is a case-law-only exercise.** The existence and scope of a common-law duty of care is built by courts, decision by decision, without a statute or regulation that sets it out. So a duty question like this one is a pure case-law exercise. The attorney has supplied the vocabulary you would otherwise get from a secondary source, the claim is negligence and the contested element is duty, which lets you drill the case-law moves in isolation: find the leading decision, read it for the rule, then test the client’s facts against analogous cases.
 
 **Where the researcher’s knowledge starts.** Firm grip on the entry point. You have the framing and the terms duty and negligence. So you start with a Focusing question rather than an exploratory one.
 
@@ -185,7 +185,7 @@ Check your chain against this walkthrough one question at a time.
 
 *Answer:* The student confirms currency using the eCFR, the List of CFR Sections Affected, and a citator, because regulations are amended frequently. \[Run the full currency check.\]
 
-**\*Incorporation by reference:** Some OSHA provisions incorporate outside consensus standards, such as ANSI standards, by reference. An incorporated standard carries the force of law even though its text never appears in the CFR. If a relevant criterion points to one, “what does the incorporated standard require?” is a real next question, not a detail to skip.\*
+**\*Incorporation by reference:** Some OSHA provisions incorporate outside consensus standards, such as ANSI standards, by reference. An incorporated standard carries the force of law even though its text never appears in the CFR. If a relevant criterion points to one, “what does the incorporated standard require?” is a real next question.\*
 
 **Closure.** Practical and analytical. The regulation answers the client’s question: fall protection is required at six feet, so yes at twenty; the regulation specifies the acceptable systems, defines the surface categories that determine which one applies, provides a conditional alternative for residential work, and rests on the Occupational Safety and Health Act. The remaining factual input, this roof’s slope, is identified, and currency is confirmed. Whether a court has interpreted a particular term, or whether OSHA guidance addresses a wrinkle, would be the next questions, but they call for case law and agency guidance and so fall outside this regulation-only drill.
 
