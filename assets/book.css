@@ -231,6 +231,20 @@ h2:hover .anchor,h3:hover .anchor,.anchor:focus{opacity:1;}
 .try-opt[aria-pressed=true]{border-color:var(--teal);box-shadow:inset 4px 0 0 var(--teal);}
 .try-opt.ok{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok);background:var(--ok-tint);}
 .try-opt.no{border-color:var(--no);border-style:dotted;border-width:2px;box-shadow:inset 4px 0 0 var(--no);background:var(--no-tint);}
+/* A mark beside every answered state, so right and wrong never rest on colour alone. The "/ ''" keeps
+   screen readers from announcing the symbol; the feedback text already says it in words. */
+.try .good::before,.try .bad::before{display:inline-block;margin-right:.45em;font-weight:700;}
+.try .good::before{content:"\2713";content:"\2713" / "";color:var(--ok);}
+.try .bad::before{content:"\2717";content:"\2717" / "";color:var(--no);}
+.try-opt.ok::after,.try-opt.no::after{float:right;margin-left:12px;font-weight:700;}
+.try-opt.ok::after{content:"\2713";content:"\2713" / "";color:var(--ok);}
+.try-opt.no::after{content:"\2717";content:"\2717" / "";color:var(--no);}
+.try-bin.ok::before,.try-bin.no::before{display:inline-block;margin-right:.35em;text-decoration:none;}
+.try-bin.ok::before{content:"\2713";content:"\2713" / "";}
+.try-bin.no::before{content:"\2717";content:"\2717" / "";}
+.try.live .m.v-ok::after,.try.live .m.v-bad::after{display:inline-block;margin-left:.2em;font-size:.8em;font-weight:700;}
+.try.live .m.v-ok::after{content:"\2713";content:"\2713" / "";color:var(--ok);}
+.try.live .m.v-bad::after{content:"\2717";content:"\2717" / "";color:var(--no);}
 /* sort */
 .try-sort,.try-order,.try-check,.try-results{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
 .try-sort > li{background:var(--white);border:1px solid var(--rule-strong);border-radius:6px;padding:8px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;}
