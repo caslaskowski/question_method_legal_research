@@ -21,6 +21,7 @@
   --ink:#241d18; --ink-soft:#4a4038; --ink-faint:#6f6358;
   --rule:#e8ddcd; --rule-strong:#c6b8a4; --rule-ui:#948369; --callout:#f8f2ea;   /* --rule-ui: 3:1 against paper, cream and panel, for field boundaries */
   --flag-bg:#fff3a8; --flag-ink:#5a4700;
+  --ok:#2c7a4b; --ok-tint:#eef6f0; --no:#b3541e; --no-tint:#fbf1ea; --warn:#b9893b;   /* correct and incorrect answers in the interactives */
   --sans:"Lato","Helvetica Neue",Arial,sans-serif;
   --serif:var(--sans);
   --slab:"Zilla Slab",Rockwell,Georgia,serif;
@@ -221,37 +222,37 @@ h2:hover .anchor,h3:hover .anchor,.anchor:focus{opacity:1;}
 .try-hint,.try-score,.try-read{font-size:.86rem!important;color:var(--ink-faint);margin:.4em 0!important;}
 .try-out p,.try-note p,.try-panel p{margin:.5em 0 0;}
 .try .good,.try .bad{border-left:4px solid;padding:6px 12px;border-radius:0 4px 4px 0;background:var(--white);}
-.try .good{border-color:#2c7a4b;}
-.try .bad{border-color:#b3541e;}
+.try .good{border-color:var(--ok);}
+.try .bad{border-color:var(--no);}
 /* choice */
 .try-opts{display:grid;gap:8px;}
 .try-opt{text-align:left;background:var(--white);border:1.5px solid var(--rule-strong);border-radius:6px;padding:9px 14px;color:var(--ink);font-size:1rem!important;line-height:1.4;}
 .try-opt:hover{border-color:var(--teal);}
 .try-opt[aria-pressed=true]{border-color:var(--teal);box-shadow:inset 4px 0 0 var(--teal);}
-.try-opt.ok{border-color:#2c7a4b;box-shadow:inset 4px 0 0 #2c7a4b;background:#eef6f0;}
-.try-opt.no{border-color:#b3541e;box-shadow:inset 4px 0 0 #b3541e;background:#fbf1ea;}
+.try-opt.ok{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok);background:var(--ok-tint);}
+.try-opt.no{border-color:var(--no);box-shadow:inset 4px 0 0 var(--no);background:var(--no-tint);}
 /* sort */
 .try-sort,.try-order,.try-check,.try-results{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
 .try-sort > li{background:var(--white);border:1px solid var(--rule-strong);border-radius:6px;padding:8px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;}
-.try-sort > li.done{border-color:#2c7a4b;}
+.try-sort > li.done{border-color:var(--ok);}
 .try-sort .try-note{grid-column:1/-1;}
 .try-sort .try-note:empty{display:none;}
 .try-sort .try-note p{margin:0;font-size:.9rem;}
 .try-bins{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;}
 .try-bin{background:var(--white);border:1.5px solid var(--teal);color:var(--teal-deep);border-radius:99px;padding:3px 12px;font-size:.84rem!important;font-weight:600;}
 .try-bin:hover:not(:disabled){background:var(--teal-tint);}
-.try-bin.ok{background:#2c7a4b;border-color:#2c7a4b;color:#fff;}
-.try-bin.no{border-color:#b3541e;color:#b3541e;text-decoration:line-through;opacity:.7;}
+.try-bin.ok{background:var(--ok);border-color:var(--ok);color:#fff;}
+.try-bin.no{border-color:var(--no);color:var(--no);text-decoration:line-through;opacity:.7;}
 .try-bin:disabled:not(.ok):not(.no){opacity:.35;}
 .try-sort.many > li{grid-template-columns:1fr;}.try-sort.many .try-bins{justify-content:flex-start;}
 @media (max-width:640px){.try-sort > li{grid-template-columns:1fr;}.try-bins{justify-content:flex-start;}}
 /* order */
 .try-order > li{background:var(--white);border:1px solid var(--rule-strong);border-radius:6px;padding:6px 12px;display:flex;gap:12px;align-items:center;}
-.try-order > li.ok{border-color:#2c7a4b;background:#eef6f0;}
-.try-order > li.no{border-color:#b3541e;}
+.try-order > li.ok{border-color:var(--ok);background:var(--ok-tint);}
+.try-order > li.no{border-color:var(--no);}
 .try-mark{margin-left:auto;font-size:.85rem;font-weight:600;white-space:nowrap;}
-.try-order > li.ok .try-mark{color:#2c7a4b;}
-.try-order > li.no .try-mark{color:#b3541e;}
+.try-order > li.ok .try-mark{color:var(--ok);}
+.try-order > li.no .try-mark{color:var(--no);}
 .try-move{display:flex;gap:4px;}
 .try-move button{width:30px;height:30px;border:1.5px solid var(--teal);background:var(--white);color:var(--teal-deep);border-radius:4px;font-weight:700;}
 .try-move button:disabled{opacity:.3;}
@@ -299,9 +300,9 @@ h2:hover .anchor,h3:hover .anchor,.anchor:focus{opacity:1;}
 .try.live .m:hover{background:#dde1e5;}
 .try.live .m.seen{background:transparent;}
 .try.live .m[aria-pressed=true]{background:var(--spark-tint);border-color:var(--spark);}
-.try.live .m.v-ok{border-color:#2c7a4b;background:#eef6f0;}
-.try.live .m.v-bad{border-color:#a12a2a;background:#f9e9e9;}
-.try.live .m.v-warn{border-color:#b9893b;background:var(--callout);}
+.try.live .m.v-ok{border-color:var(--ok);background:var(--ok-tint);}
+.try.live .m.v-bad{border-color:var(--no);background:var(--no-tint);}
+.try.live .m.v-warn{border-color:var(--warn);background:var(--callout);}
 .try-cite > p:not(.try-head):not(.try-hint):not(.try-score):not(.try-lead){text-align:center;font-size:1.3rem!important;line-height:2.9!important;}
 .try-cite.live .m{display:inline-flex;flex-direction:column;align-items:center;line-height:1.3;vertical-align:top;padding:2px 6px;}
 .try-cite .m small{font-family:var(--mono);font-size:.58rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);font-style:normal;}
@@ -355,13 +356,13 @@ h2:hover .anchor,h3:hover .anchor,.anchor:focus{opacity:1;}
 .try-chip:hover{border-color:var(--teal);}
 .try-read{font-family:var(--mono)!important;font-size:.78rem!important;}
 .try-results > li{background:var(--white);border:1px solid var(--rule-strong);border-left:4px solid var(--rule-strong);border-radius:6px;padding:6px 12px;}
-.try-results > li.rel{border-left-color:#2c7a4b;}
+.try-results > li.rel{border-left-color:var(--ok);}
 .try-results > li.missed{background:transparent;border-style:dashed;}
 .try-results p{margin:0;}
 .try-results .r-t{font-weight:600;font-size:.92rem;}
 .try-results .r-x{font-size:.88rem;color:var(--ink-soft);}
 .try-results small{font-family:var(--mono);font-weight:500;font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:0 7px;margin-left:4px;white-space:nowrap;}
-.try-results small.on{background:#dcefe2;color:#1d5a35;}
+.try-results small.on{background:var(--ok-tint);color:var(--ok);}
 .try-results small.off{background:var(--spark-tint);color:var(--spark-deep);}
 .try-results mark{background:var(--flag-bg);padding:0 1px;}
 /* without scripts: show the content as an answered list */
