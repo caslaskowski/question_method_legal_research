@@ -85,7 +85,7 @@ A passing harvest from a single encyclopedia entry on the grandparents’ questi
 
 ### Exercise 4.3 — The Chapter 4 Drill (Secondary Sources Only): Where Do I Even Start?
 
-The model chain is the first walkthrough in Appendix E. Compare your chain to it one question at a time, using Appendix E’s own test. Your questions need not match word for word. Each of yours should follow from the answer before it and stay in the chain you were running down, one element through its sub-issues before you moved sideways.
+The model chain is the first walkthrough in Appendix E. Compare your chain to it one question at a time, using Appendix E’s own test. Your questions need not match word for word. You should be able to say where each of yours came from (the answer before it, your research map, or the scenario), and each should stay in the chain you were running down, one element through its sub-issues before you moved sideways.
 
 ## Chapter 5
 
@@ -99,7 +99,7 @@ Three facts survive the test, each with its sentence. The curricular production:
 
 ### Exercise 5.3 — The Chapter 5 Drill (Case Law Only): Did the Store Owe a Duty?
 
-The model chain is in Appendix E. Same comparison discipline: question by question, each one following from the stated answer before it and staying in its chain.
+The model chain is in Appendix E. Use the same comparison: question by question, with a source you can name for each one and each staying in its chain.
 
 ## Chapter 6
 
