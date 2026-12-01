@@ -14,7 +14,7 @@ Chapter 3’s demonstration shows selected Research Log entries and outline snap
 | Findings | *Tinker* starts the student free speech case law: rights survive the schoolhouse gate, and restriction requires material and substantial disruption. Later cases set context-specific standards: *Fraser* permits schools to bar lewd speech inconsistent with the basic educational mission, and *Hazelwood* governs school-sponsored publications like a curricular newspaper, tying regulation to “legitimate pedagogical concerns.” Answers the question fully, for orientation. It also identifies which branch of the doctrine governs our facts. |
 | Source Consulted | Legal encyclopedia entry, “Students, Constitutional Rights” \[Encyclopedia entry citation, with currency date\] |
 | Next Question | What are the bounds of student free speech rights in school? |
-| Notes | *Tinker* is foundational. Our paper is produced in a journalism class, so the school-sponsored branch (*Hazelwood*) is the thread to pull, but *Hazelwood* seems to build on *Fraser*, so *Fraser* gets a read after *Tinker*. The entry used “legitimate pedagogical concerns” without defining it; parked as a future Definitional question. |
+| Notes | *Tinker* is foundational. Our paper is produced in a journalism class, so the school-sponsored branch (*Hazelwood*) is the thread to pull, but *Hazelwood* seems to build on *Fraser*, so *Fraser* gets a read after *Tinker*. The entry used “legitimate pedagogical concerns” without defining it; parked as a future definitional question. |
 
 ### Entry 2: Q2, the foundation
 

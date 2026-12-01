@@ -19,7 +19,7 @@ annotated code
 annotated outline
 :   The running document that records the product of research: each question's synthesized answer, organized under the structure the final document will take. (Chapter 3)
 
-Application question
+application question
 :   A question asking how courts or other authorities have applied a rule to facts in decided matters, answered by locating decisions with facts like the client’s (fact-finding) or, when no articulated rule governs, by building the rule from several sources by analogy (constructive application). Applying the rule to the client’s own facts is a writing step. (Chapter 3)
 
 authority note
@@ -67,10 +67,10 @@ concurrence
 constitution
 :   The document that sets up the structure of government, defines the limits of government power, and guarantees individual rights; the supreme law of its jurisdiction, so any other law that conflicts with it is invalid. (Chapter 1)
 
-constructive Application question
-:   An Application question asked when no articulated rule yet governs, so the applicable rule itself has to be built from several sources, reasoning by analogy from related contexts. (Chapter 3)
+constructive application question
+:   An application question asked when no articulated rule yet governs, so the applicable rule itself has to be built from several sources, reasoning by analogy from related contexts. (Chapter 3)
 
-Definitional question
+definitional question
 :   A question asking what a word or phrase means, answered by a dictionary for a working definition or by the statute's definitions section, a regulation, or case law when precision is critical. (Chapter 3)
 
 dictum
@@ -91,23 +91,23 @@ docket
 editorial enhancements
 :   The material an annotated code pairs with the statute text, such as case annotations, cross-references, and research aids, turning bare text into a hub that connects to the rest of the legal landscape. (Chapter 6)
 
-Exploratory question
+exploratory question
 :   A question asking what the legal landscape looks like, answered by an encyclopedia or general search (no-clue), a treatise (foundational), or ALRs, Restatements, and 50-state surveys (survey). (Chapter 3)
 
-fact-finding Application question
-:   An Application question that goes looking for cases with facts like your client’s, where the rule was applied in analogous circumstances. (Chapter 3)
+fact-finding application question
+:   An application question that goes looking for cases with facts like your client’s, where the rule was applied in analogous circumstances. (Chapter 3)
 
 Federal Register
 :   The daily federal publication of proposed and final rules, notices, and presidential documents. (Chapter 7)
 
-Focusing question
+focusing question
 :   A question asking what the specific governing rule, standard, or test is; the move from secondary to primary authority. (Chapter 3)
 
 FOIA request
 :   A request under the Freedom of Information Act for agency records not otherwise published, a research route to materials the agency has not made public. (Chapter 11)
 
-foundational Exploratory question
-:   An Exploratory question asked when you have a general sense of the area but need to understand the general structure of the law: the elements of a claim, the factors in a test, the major debates, the terms of art. (Chapter 3)
+foundational exploratory question
+:   An exploratory question asked when you have a general sense of the area but need to understand the general structure of the law: the elements of a claim, the factors in a test, the major debates, the terms of art. (Chapter 3)
 
 frequency operator
 :   A search operator requiring a term to appear at least n times in a document (ATLEAST3(preemption)), retrieving documents that discuss the term substantively rather than in passing. (Chapter 9)
@@ -151,8 +151,8 @@ majority opinion
 natural language searching
 :   A search method that allows the user to submit conversational sentences or questions instead of rigid keywords to search the database for relevant authority. (Chapter 2)
 
-no-clue Exploratory question
-:   An Exploratory question asked when you have no familiarity with the area at all: you do not know the relevant terms, the key cases, or even whether the issue is mostly statutory or mostly common law. (Chapter 3)
+no-clue exploratory question
+:   An exploratory question asked when you have no familiarity with the area at all: you do not know the relevant terms, the key cases, or even whether the issue is mostly statutory or mostly common law. (Chapter 3)
 
 Notice of Proposed Rulemaking (NPRM)
 :   The Federal Register notice proposing a rule and opening the public comment period; the record of the agency's intent. (Chapter 7)
@@ -245,7 +245,7 @@ supervisory duties (Rules 5.1 & 5.3)
 :   The duties requiring lawyers with supervisory authority to make reasonable efforts to ensure that subordinate lawyers’ and nonlawyers’ work, including delegated research, conforms to professional obligations. (Chapter 12)
 
 survey question
-:   An Exploratory question asked when you need to know how multiple jurisdictions have handled the same issue. (Chapter 3)
+:   An exploratory question asked when you need to know how multiple jurisdictions have handled the same issue. (Chapter 3)
 
 terms-and-connectors searching
 :   The precision search mode built from Boolean operators, proximity connectors, expanders, and phrase searching. (Chapter 2)

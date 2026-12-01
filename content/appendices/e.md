@@ -49,15 +49,15 @@ Check your chain against this walkthrough one question at a time.
 
 *Answer:* A survey tool shows where the state falls, whether it recognizes the exception at all and whether it reads it narrowly or broadly, and it collects the in-state cases.
 
-*If the state recognizes the exception, the next question, whether this firing fits, is an Application question answerable only by the primary cases. Record the citations and stop the thread here; that work belongs to Chapter 5.*
+*If the state recognizes the exception, the next question, whether this firing fits, is an application question answerable only by the primary cases. Record the citations and stop the thread here; that work belongs to Chapter 5.*
 
 **Q5. Is there a separate law that protects employees who complain together about wages or working conditions?** *(Foundational / definitional, sibling: labor-law secondary source)*
 
 *Answer:* A labor-law secondary source supplies the term of art: “protected concerted activity” under the National Labor Relations Act. It explains that the protection can reach even non-union private employees, names the agency that enforces it, and adds the caveat that it generally protects collective rather than purely individual complaints. It cites the governing statute and leading decisions.
 
-*Whether one employee’s solo post qualifies is a Focusing question for the statute and the cases, out of scope here. Record the citations.*
+*Whether one employee’s solo post qualifies is a focusing question for the statute and the cases, out of scope here. Record the citations.*
 
-**Closure.** Practical, and by design. The secondary sources have handed the team the governing framework, the at-will default plus the two exceptions the facts implicate, told you which threads the facts touch, and supplied the primary-authority citations to chase next. Every remaining question is a Focusing or Application question that requires primary authority, which is the work of Chapters 5 and 6. For this exercise, that boundary is the right place to stop. Note what remains open so the next researcher can pick it up.
+**Closure.** Practical, and by design. The secondary sources have handed the team the governing framework, the at-will default plus the two exceptions the facts implicate, told you which threads the facts touch, and supplied the primary-authority citations to chase next. Every remaining question is a focusing or application question that requires primary authority, which is the work of Chapters 5 and 6. For this exercise, that boundary is the right place to stop. Note what remains open so the next researcher can pick it up.
 
 **What this drill builds.** Choosing the right secondary source for the question in hand, reading for breadth rather than depth, letting facts become relevant as the doctrine reveals them, and recognizing the secondary-to-primary boundary as the natural end of the orientation phase.
 
@@ -69,7 +69,7 @@ Check your chain against this walkthrough one question at a time.
 
 **Why this is a case-law-only exercise.** The existence and scope of a common-law duty of care is built by courts, decision by decision, without a statute or regulation that sets it out. So a duty question like this one is a pure case-law exercise. The attorney has supplied the vocabulary you would otherwise get from a secondary source, the claim is negligence and the contested element is duty, which lets you drill the case-law moves in isolation: find the leading decision, read it for the rule, then test the client’s facts against analogous cases.
 
-**Where the researcher’s knowledge starts.** Firm grip on the entry point. You have the framing and the terms duty and negligence. So you start with a Focusing question rather than an exploratory one.
+**Where the researcher’s knowledge starts.** Firm grip on the entry point. You have the framing and the terms duty and negligence. So you start with a focusing question rather than an exploratory one.
 
 **Q1. Under our state’s law, does a business owe its customers a duty to protect them from the criminal acts of third parties on its premises?** *(Focusing)*
 
@@ -97,7 +97,7 @@ Check your chain against this walkthrough one question at a time.
 
 **Closure.** Analytical. The case law establishes the general no-duty rule, the special-relationship exception, the foreseeability test the state follows, and how analogous cases have applied it; the client’s facts are written beside those cases in the outline’s brackets. Every question is answered or identified as genuinely open, all within case law, and you can now state whether a duty likely existed. Whether the store then breached that duty, and questions of causation and damages, are separate elements, but the attorney asked only about duty, so you have reached closure on the assigned question. Flag the remaining elements as out of scope.
 
-**What this drill builds.** Moving from a Focusing question to fact-driven application, identifying the dispositive facts in an opinion and comparing them to a client’s facts, distinguishing adverse authority, and using a precisely scoped question to discard the wrong line of cases. These are the named case-law competencies the chapter teaches.
+**What this drill builds.** Moving from a focusing question to fact-driven application, identifying the dispositive facts in an opinion and comparing them to a client’s facts, distinguishing adverse authority, and using a precisely scoped question to discard the wrong line of cases. These are the named case-law competencies the chapter teaches.
 
 **Before you rely on it.** The general no-duty rule, the special-relationship exception, and the four foreseeability approaches are well-established categories, but which approach a given state follows, and how its courts apply it, is jurisdiction-specific. Verify the controlling test and the analogous cases in your jurisdiction.
 
@@ -107,7 +107,7 @@ Check your chain against this walkthrough one question at a time.
 
 **Why this is a statutes-only exercise.** The client’s core question, whether recording without notice is lawful, is answered by the text of a single statutory scheme. The attorney has pointed you to it, so you can drill the statutory-reading moves in isolation: read the operative prohibition precisely, check the definitions section that controls its key term, scan for exceptions, find the penalty provision, and spot the one unclear standard that would send a later researcher outside the text.
 
-**Where the researcher’s knowledge starts.** Firm grip on the entry point. You are pointed to the statute, even if you do not yet know the phrase “all-party consent.” The statute’s own definitions will supply the vocabulary, so you start with a Focusing question.
+**Where the researcher’s knowledge starts.** Firm grip on the entry point. You are pointed to the statute, even if you do not yet know the phrase “all-party consent.” The statute’s own definitions will supply the vocabulary, so you start with a focusing question.
 
 **Q1. Under California law, may a person record a phone conversation without the other party’s consent?** *(Focusing)*
 
@@ -133,7 +133,7 @@ Check your chain against this walkthrough one question at a time.
 
 *Answer:* The penalty provision in the same chapter specifies the consequences of a violation, which research reveals includes the nature of the liability the client would face. \[Read the penalty provision for the exact consequence.\]
 
-**\*The unclear standard, and where it points:** Whether a particular phone interview is a confidential communication, that is, whether the source had a reasonable expectation against recording, is a standard the text does not fully resolve. Under this chapter’s discipline, that unclear standard becomes the next question, and it points outside the statute: how have California courts applied the confidential-communication definition to phone interviews like this one? That is an Application question for case law, out of scope for this statute-only drill. Record it.\*
+**\*The unclear standard, and where it points:** Whether a particular phone interview is a confidential communication, that is, whether the source had a reasonable expectation against recording, is a standard the text does not fully resolve. Under this chapter’s discipline, that unclear standard becomes the next question, and it points outside the statute: how have California courts applied the confidential-communication definition to phone interviews like this one? That is an application question for case law, out of scope for this statute-only drill. Record it.\*
 
 **\*Currency check:** Before relying on the statute, confirm the version in force using the historical and amendment notes and a citator. Statutory text changes, and the language that governs your client is the language that was in effect for the relevant events.\*
 
@@ -149,7 +149,7 @@ Check your chain against this walkthrough one question at a time.
 
 **Why this is a regulations-only exercise.** The operative requirement here is in the Code of Federal Regulations. The enabling statute sets the agency’s authority, but the height triggers, the accepted systems, and the technical specifications are in the regulation. So this is a regulation-only drill, and you practice reading a CFR section in full: the authority note that links it to its statute, the definitions section that controls its terms, the operative shall and must, the exceptions and thresholds, any incorporation of an outside standard, and the currency check the chapter stresses above all others.
 
-**Where the researcher’s knowledge starts.** Firm grip on the entry point. You are pointed to the OSHA construction regulations, though you may not yet know the specific part. Locating it is the first move, so you start with a Focusing question. The client’s request also bundles three questions, whether protection is required, at what height, and what counts as acceptable, and the method takes them one at a time, starting with the trigger.
+**Where the researcher’s knowledge starts.** Firm grip on the entry point. You are pointed to the OSHA construction regulations, though you may not yet know the specific part. Locating it is the first move, so you start with a focusing question. The client’s request also bundles three questions, whether protection is required, at what height, and what counts as acceptable, and the method takes them one at a time, starting with the trigger.
 
 **Q1. At what height do OSHA’s construction regulations require an employer to provide fall protection?** *(Focusing)*
 
@@ -229,7 +229,7 @@ This is the model for the capstone. Check your chain against it one question at 
 
 *Answer:* Research reveals a residual overlay: some states and localities have enacted drone-specific privacy or surveillance statutes, and general tort law, trespass and invasion of privacy, may apply to capturing images of people or private property. The law here is unsettled and varies by jurisdiction, and there is an open question about how far federal aviation law preempts state and local drone regulation. \[Identify the jurisdiction’s statutes and leading cases, and note the preemption question.\]
 
-*Whether this client’s operation creates exposure depends on the jurisdiction’s statutes and cases, which become Focusing and Application sub-questions.*
+*Whether this client’s operation creates exposure depends on the jurisdiction’s statutes and cases, which become focusing and application sub-questions.*
 
 **Q6. How does this state’s law treat aerial photography of private property?** *(Focusing: statute and case law)*
 
