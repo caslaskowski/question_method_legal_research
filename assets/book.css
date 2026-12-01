@@ -11,10 +11,10 @@
 @font-face{font-family:"IBM Plex Mono";font-weight:400;font-display:swap;src:url("fonts/ibm-plex-mono-400.woff2") format("woff2");}
 
 :root{
-  /* Brand palette: the deep red of firebrandlibrarian.com is the accent; its complement, a deep
-     spruce, takes the role the navy used to play; the page is warm paper rather than white. */
+  /* Brand palette: the deep red of firebrandlibrarian.com is the accent; a slate charcoal
+     takes the role the navy used to play; the page is warm paper rather than white. */
   --red:#9e3232; --red-deep:#7e2727; --red-tint:#f6eae7;
-  --navy:#256060; --navy-deep:#1b4747; --teal:#1f6b66; --teal-deep:#164f4b; --teal-tint:#e3efed;
+  --navy:#343c45; --navy-deep:#252b32; --teal:#3d4a57; --teal-deep:#2b353f; --teal-tint:#e9ebed;
   --spark:var(--red); --spark-deep:var(--red-deep); --spark-tint:var(--red-tint);
   --crimson:var(--red); --crimson-deep:var(--red-deep);
   --paper:#faf6ef; --panel:#f3ebdf; --white:#fffdf9; --obj:#efe6d8;
@@ -150,8 +150,8 @@ td p{font-size:inherit;margin:0;}
 .cover{background:var(--navy);color:#fdf8ec;text-align:center;padding:48px 24px 44px;margin:0 0 30px;}
 .qmarks{position:relative;height:190px;font-family:var(--slab);font-weight:700;font-size:190px;line-height:1;}
 .qmarks span{position:absolute;left:50%;transform:translateX(-50%);}
-.qmarks span:nth-child(1){top:-56px;color:#8fb3b0;}
-.qmarks span:nth-child(2){top:-22px;color:#5f8f8c;}
+.qmarks span:nth-child(1){top:-56px;color:#aab2bb;}
+.qmarks span:nth-child(2){top:-22px;color:#7d8893;}
 .qmarks span:nth-child(3){top:12px;color:var(--spark);}
 .cover-kick,.cover-by{font-weight:900;letter-spacing:.3em;text-transform:uppercase;color:var(--spark-tint);font-size:.95rem!important;margin:28px 0 14px;}
 .cover h1{font-family:var(--slab);font-weight:700;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.08;margin:0 auto;max-width:11em;color:#fdf8ec;}
@@ -296,7 +296,7 @@ h2:hover .anchor,h3:hover .anchor,.anchor:focus{opacity:1;}
 .try[data-kind=annotate] > p,.try[data-kind=annotate] > blockquote p{font-family:var(--serif);font-size:1.08rem;line-height:1.75;}
 .try[data-kind=annotate] > blockquote{margin:.6em 0;padding:8px 16px;background:var(--white);border:1px solid var(--rule-strong);border-radius:6px;}
 .try.live .m{background:var(--teal-tint);border-bottom:2px solid var(--teal);cursor:pointer;border-radius:2px;padding:0 2px;}
-.try.live .m:hover{background:#cfe3e0;}
+.try.live .m:hover{background:#dde1e5;}
 .try.live .m.seen{background:transparent;}
 .try.live .m[aria-pressed=true]{background:var(--spark-tint);border-color:var(--spark);}
 .try.live .m.v-ok{border-color:#2c7a4b;background:#eef6f0;}
